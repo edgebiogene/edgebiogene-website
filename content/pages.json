@@ -1,0 +1,635 @@
+[
+ {
+  "slug": "",
+  "path": "/",
+  "title": "Laboratory Equipment Supplier in Dehradun | Edge Biogene",
+  "description": "Lab equipment, diagnostic reagents and laboratory consumables from Edge Biogene in Dehradun. Request multi-brand bulk sourcing and PAN India quotations.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "@id": "https://edgebiogene.com/#business",
+    "name": "Edge Biogene Diagnostic",
+    "url": "https://edgebiogene.com/",
+    "logo": "https://edgebiogene.com/images/logo.png",
+    "image": "https://edgebiogene.com/images/logo.png",
+    "telephone": "+917009350898",
+    "email": "sales.edgebiogene@gmail.com",
+    "description": "B2B wholesale supplier and multi-brand sourcing partner for laboratory and hospital products in Dehradun, Uttarakhand.",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No-1, Near Hanuman Mandir, Balawala, Haridwar Road",
+     "addressLocality": "Dehradun",
+     "addressRegion": "Uttarakhand",
+     "postalCode": "248001",
+     "addressCountry": "IN"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://edgebiogene.com/#website",
+    "url": "https://edgebiogene.com/",
+    "name": "Edge Biogene",
+    "publisher": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   }
+  ],
+  "prio": "1.0"
+ },
+ {
+  "slug": "about-us",
+  "path": "/about-us/",
+  "title": "About Edge Biogene | Laboratory Wholesale Supplier",
+  "description": "Learn how Dehradun-based Edge Biogene grew from rapid diagnostic products to custom laboratory and hospital supplies sourcing for business buyers.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "@id": "https://edgebiogene.com/#business",
+    "name": "Edge Biogene Diagnostic",
+    "url": "https://edgebiogene.com/",
+    "logo": "https://edgebiogene.com/images/logo.png",
+    "image": "https://edgebiogene.com/images/logo.png",
+    "telephone": "+917009350898",
+    "email": "sales.edgebiogene@gmail.com",
+    "description": "B2B wholesale supplier and multi-brand sourcing partner for laboratory and hospital products in Dehradun, Uttarakhand.",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No-1, Near Hanuman Mandir, Balawala, Haridwar Road",
+     "addressLocality": "Dehradun",
+     "addressRegion": "Uttarakhand",
+     "postalCode": "248001",
+     "addressCountry": "IN"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "About Us",
+      "item": "https://edgebiogene.com/about-us/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.8"
+ },
+ {
+  "slug": "blood-collection-tubes",
+  "path": "/blood-collection-tubes/",
+  "title": "Blood Collection Tubes Wholesale | Edge Biogene",
+  "description": "Request bulk blood collection tubes and sample collection vials by additive, tube material, volume, cap type and pack size.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://edgebiogene.com/products/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Blood Collection Tubes",
+      "item": "https://edgebiogene.com/blood-collection-tubes/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.7"
+ },
+ {
+  "slug": "bulk-laboratory-supplies",
+  "path": "/bulk-laboratory-supplies/",
+  "title": "Bulk Laboratory Supplies & Custom Orders | Edge Biogene",
+  "description": "Request bulk laboratory supplies, multi-item quotes and custom procurement support. Share product, quantity, specifications and delivery details.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Bulk & Custom Orders",
+      "item": "https://edgebiogene.com/bulk-laboratory-supplies/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.9"
+ },
+ {
+  "slug": "contact",
+  "path": "/contact/",
+  "title": "Contact Edge Biogene Dehradun | Bulk Lab Quotes",
+  "description": "Contact Edge Biogene Diagnostic in Dehradun for laboratory products, wholesale quotations, multi-brand sourcing and office order booking.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "@id": "https://edgebiogene.com/#business",
+    "name": "Edge Biogene Diagnostic",
+    "url": "https://edgebiogene.com/",
+    "logo": "https://edgebiogene.com/images/logo.png",
+    "image": "https://edgebiogene.com/images/logo.png",
+    "telephone": "+917009350898",
+    "email": "sales.edgebiogene@gmail.com",
+    "description": "B2B wholesale supplier and multi-brand sourcing partner for laboratory and hospital products in Dehradun, Uttarakhand.",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No-1, Near Hanuman Mandir, Balawala, Haridwar Road",
+     "addressLocality": "Dehradun",
+     "addressRegion": "Uttarakhand",
+     "postalCode": "248001",
+     "addressCountry": "IN"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Contact",
+      "item": "https://edgebiogene.com/contact/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.8"
+ },
+ {
+  "slug": "delivery-returns",
+  "path": "/delivery-returns/",
+  "title": "Delivery & Returns Information | Edge Biogene",
+  "description": "Review how product-specific delivery timelines, handling requirements and returns are confirmed for Edge Biogene B2B orders.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Delivery & Returns",
+      "item": "https://edgebiogene.com/delivery-returns/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.3"
+ },
+ {
+  "slug": "diagnostic-reagents",
+  "path": "/diagnostic-reagents/",
+  "title": "Diagnostic Reagents Supplier in India | Edge Biogene",
+  "description": "Source diagnostic reagents, controls, calibrators and laboratory chemicals subject to manufacturer specifications, storage and supply availability.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://edgebiogene.com/products/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Reagents & Chemicals",
+      "item": "https://edgebiogene.com/diagnostic-reagents/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.8"
+ },
+ {
+  "slug": "diagnostic-test-kits",
+  "path": "/diagnostic-test-kits/",
+  "title": "Diagnostic Test Kits Supplier | Edge Biogene",
+  "description": "Request suitable rapid diagnostic and laboratory test products by intended use, manufacturer, pack size and availability through Edge Biogene.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://edgebiogene.com/products/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Diagnostic Test Kits",
+      "item": "https://edgebiogene.com/diagnostic-test-kits/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.8"
+ },
+ {
+  "slug": "hospital-consumables",
+  "path": "/hospital-consumables/",
+  "title": "Hospital Consumables Wholesale India | Edge Biogene",
+  "description": "Request hospital consumables, disposable medical supplies and institution-focused sourcing support subject to brand, specification and availability.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://edgebiogene.com/products/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hospital Consumables",
+      "item": "https://edgebiogene.com/hospital-consumables/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.8"
+ },
+ {
+  "slug": "hospital-equipment",
+  "path": "/hospital-equipment/",
+  "title": "Hospital Equipment & Devices Sourcing | Edge Biogene",
+  "description": "Enquire about available hospital equipment and healthcare devices by category, brand and model through Edge Biogene wholesale procurement support.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://edgebiogene.com/products/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hospital Equipment",
+      "item": "https://edgebiogene.com/hospital-equipment/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.8"
+ },
+ {
+  "slug": "industries-we-serve",
+  "path": "/industries-we-serve/",
+  "title": "Laboratory Supplies for Hospitals & Labs | Edge Biogene",
+  "description": "Edge Biogene supports diagnostic laboratories, hospitals, clinics, distributors and institutional buyers with suitable laboratory product sourcing.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Industries",
+      "item": "https://edgebiogene.com/industries-we-serve/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.7"
+ },
+ {
+  "slug": "laboratory-analyzers",
+  "path": "/laboratory-analyzers/",
+  "title": "Laboratory Analyzers & Machines Supplier | Edge Biogene",
+  "description": "Request hematology, biochemistry and other lab analyzer models based on requirements, supplier availability and institution-specific specifications.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://edgebiogene.com/products/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Analyzers & Machines",
+      "item": "https://edgebiogene.com/laboratory-analyzers/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.8"
+ },
+ {
+  "slug": "laboratory-consumables",
+  "path": "/laboratory-consumables/",
+  "title": "Laboratory Consumables Wholesale India | Edge Biogene",
+  "description": "Enquire about blood collection supplies, specimen containers, pipette tips, plasticware and lab glassware with bulk and multi-brand sourcing options.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://edgebiogene.com/products/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Lab Consumables & Plasticware",
+      "item": "https://edgebiogene.com/laboratory-consumables/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.8"
+ },
+ {
+  "slug": "laboratory-equipment",
+  "path": "/laboratory-equipment/",
+  "title": "Laboratory Equipment Supplier in India | Edge Biogene",
+  "description": "Source microscopes, centrifuges, incubators and other laboratory equipment by brand or specifications. Request a wholesale quotation from Edge Biogene.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://edgebiogene.com/products/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Laboratory Equipment",
+      "item": "https://edgebiogene.com/laboratory-equipment/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.8"
+ },
+ {
+  "slug": "laboratory-supplies-dehradun",
+  "path": "/laboratory-supplies-dehradun/",
+  "title": "Lab Consumables & Equipment Supplier Dehradun | Edge Biogene",
+  "description": "Visit Edge Biogene in Dehradun for laboratory supply enquiries, bulk quotations and order booking. Explore lab equipment, reagents and consumables.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "@id": "https://edgebiogene.com/#business",
+    "name": "Edge Biogene Diagnostic",
+    "url": "https://edgebiogene.com/",
+    "logo": "https://edgebiogene.com/images/logo.png",
+    "image": "https://edgebiogene.com/images/logo.png",
+    "telephone": "+917009350898",
+    "email": "sales.edgebiogene@gmail.com",
+    "description": "B2B wholesale supplier and multi-brand sourcing partner for laboratory and hospital products in Dehradun, Uttarakhand.",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Shop No-1, Near Hanuman Mandir, Balawala, Haridwar Road",
+     "addressLocality": "Dehradun",
+     "addressRegion": "Uttarakhand",
+     "postalCode": "248001",
+     "addressCountry": "IN"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Laboratory Supplies Dehradun",
+      "item": "https://edgebiogene.com/laboratory-supplies-dehradun/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.8"
+ },
+ {
+  "slug": "multi-brand-laboratory-sourcing",
+  "path": "/multi-brand-laboratory-sourcing/",
+  "title": "Multi-Brand Laboratory Product Sourcing | Edge Biogene",
+  "description": "Source laboratory products by brand, model, material and specifications. Edge Biogene helps business buyers request custom multi-brand sourcing quotations.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brands & Sourcing",
+      "item": "https://edgebiogene.com/multi-brand-laboratory-sourcing/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.9"
+ },
+ {
+  "slug": "privacy-policy",
+  "path": "/privacy-policy/",
+  "title": "Privacy Policy | Edge Biogene Diagnostic",
+  "description": "Read how Edge Biogene handles quotation enquiries, business contact details and website analytics data.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Privacy Policy",
+      "item": "https://edgebiogene.com/privacy-policy/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.3"
+ },
+ {
+  "slug": "products",
+  "path": "/products/",
+  "title": "Laboratory & Medical Supply Products | Edge Biogene",
+  "description": "Explore laboratory equipment, reagents, diagnostic products, lab consumables and hospital supplies. Request specifications and bulk quotations.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://edgebiogene.com/products/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.9"
+ },
+ {
+  "slug": "terms-and-conditions",
+  "path": "/terms-and-conditions/",
+  "title": "Terms & Conditions | Edge Biogene",
+  "description": "Read the terms for laboratory supply enquiries, quotations, availability, fulfilment and use of the Edge Biogene website.",
+  "ld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://edgebiogene.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Terms & Conditions",
+      "item": "https://edgebiogene.com/terms-and-conditions/"
+     }
+    ]
+   }
+  ],
+  "prio": "0.3"
+ }
+]
