@@ -10,8 +10,17 @@ import { WA, TEL } from '@/lib/site';
 
 export const metadata = {
   metadataBase: new URL(SITE),
+  applicationName: 'Edge Biogene',
   title: { default: 'Edge Biogene | Laboratory & Medical Supplies', template: '%s' },
-  icons: { icon: '/images/favicon.png' },
+  manifest: '/site.webmanifest',
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/images/favicon.png', type: 'image/png', sizes: '192x192' },
+    ],
+    shortcut: '/favicon.ico',
+    apple: [{ url: '/images/favicon.png', type: 'image/png', sizes: '192x192' }],
+  },
 };
 export const viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover', themeColor: '#2563eb' };
 
