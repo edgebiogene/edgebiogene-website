@@ -242,3 +242,10 @@ nav ul a.on{color:var(--c2);font-weight:700}
 .xr span{word-break:normal;overflow-wrap:break-word;font-size:.9rem;line-height:1.3}.xr .qr{width:auto!important;margin:0!important;transform:scale(.92);transform-origin:right center}
 .xr .btn{width:auto!important;margin:0!important;padding:8px 14px!important;white-space:nowrap}
 @media(max-width:560px){.xr{grid-template-columns:1fr auto}.xr span{grid-column:1/-1}}
+
+.sugg{position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px rgba(37,99,235,.18);overflow:hidden;z-index:60;text-align:left}
+.sugg-item{display:block;padding:12px 18px;color:var(--ink,#0f172a);font-size:.95rem;text-decoration:none;border-bottom:1px solid #eef3fb}
+.sugg-item:hover{background:#eef3fb;color:var(--c2)}
+.sugg-none{padding:12px 18px;color:var(--mu);font-size:.92rem}
+.nores{max-width:760px;margin:10px auto 40px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;color:var(--mu)}
+.nores a{color:var(--c2);font-weight:700}
