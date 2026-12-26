@@ -2,8 +2,8 @@
  {
   "slug": "",
   "path": "/",
-  "title": "Laboratory Equipment Supplier in Dehradun | Edge Biogene",
-  "description": "Lab equipment, diagnostic reagents and laboratory consumables from Edge Biogene in Dehradun. Request multi-brand bulk sourcing and PAN India quotations.",
+  "title": "Laboratory Equipment & Consumables Supplier in Uttarakhand | Edge Biogene",
+  "description": "Laboratory equipment & consumables supplier in Uttarakhand for hospitals and diagnostic labs. Dehradun-based wholesale supply and bulk quotations.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -15,7 +15,7 @@
     "image": "https://edgebiogene.com/images/logo.png",
     "telephone": "+917009350898",
     "email": "sales.edgebiogene@gmail.com",
-    "description": "B2B wholesale supplier and multi-brand sourcing partner for laboratory and hospital products in Dehradun, Uttarakhand.",
+    "description": "B2B wholesale supplier and multi-brand sourcing partner for laboratory and hospital products in Uttarakhand, based in Dehradun.",
     "address": {
      "@type": "PostalAddress",
      "streetAddress": "Shop No-1, Near Hanuman Mandir, Balawala, Haridwar Road",
@@ -23,6 +23,10 @@
      "addressRegion": "Uttarakhand",
      "postalCode": "248001",
      "addressCountry": "IN"
+    },
+    "areaServed": {
+     "@type": "State",
+     "name": "Uttarakhand"
     }
    },
    {
