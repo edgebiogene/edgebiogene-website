@@ -33,7 +33,10 @@
     "areaServed": {
      "@type": "State",
      "name": "Uttarakhand"
-    }
+    },
+    "sameAs": [
+     "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r"
+    ]
    },
    {
     "@context": "https://schema.org",
@@ -44,15 +47,74 @@
     "publisher": {
      "@id": "https://edgebiogene.com/#business"
     }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/#webpage",
+    "url": "https://edgebiogene.com/",
+    "name": "Laboratory Equipment & Consumables Supplier in Uttarakhand | Edge Biogene",
+    "description": "Laboratory equipment & consumables supplier in Uttarakhand for hospitals and diagnostic labs. Dehradun-based wholesale supply and bulk quotations.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy laboratory equipment and consumables wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of laboratory equipment and consumables for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of laboratory equipment and consumables?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "1.0"
+  "prio": "1.0",
+  "keywords": [
+   "laboratory equipment supplier in Uttarakhand",
+   "lab consumables supplier Uttarakhand",
+   "medical equipment wholesale Uttarakhand",
+   "hospital supplies supplier Dehradun"
+  ]
  },
  {
   "slug": "about-us",
   "path": "/about-us/",
-  "title": "About Edge Biogene | Laboratory Wholesale Supplier",
-  "description": "Learn how Dehradun-based Edge Biogene grew from rapid diagnostic products to custom laboratory and hospital supplies sourcing for business buyers.",
+  "title": "About Edge Biogene | Lab & Hospital Supplies Supplier, Uttarakhand",
+  "description": "Edge Biogene is a Dehradun-based B2B supplier of laboratory and hospital products serving Uttarakhand with wholesale supply and multi-brand sourcing.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -78,7 +140,14 @@
      "latitude": 30.2524789,
      "longitude": 78.1112429
     },
-    "hasMap": "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r"
+    "hasMap": "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r",
+    "areaServed": {
+     "@type": "State",
+     "name": "Uttarakhand"
+    },
+    "sameAs": [
+     "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r"
+    ]
    },
    {
     "@context": "https://schema.org",
@@ -97,15 +166,35 @@
       "item": "https://edgebiogene.com/about-us/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/about-us/#webpage",
+    "url": "https://edgebiogene.com/about-us/",
+    "name": "About Edge Biogene | Lab & Hospital Supplies Supplier, Uttarakhand",
+    "description": "Edge Biogene is a Dehradun-based B2B supplier of laboratory and hospital products serving Uttarakhand with wholesale supply and multi-brand sourcing.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
    }
   ],
-  "prio": "0.8"
+  "prio": "0.8",
+  "keywords": [
+   "about Edge Biogene",
+   "laboratory wholesale supplier Uttarakhand",
+   "medical supplies company Dehradun"
+  ]
  },
  {
   "slug": "blood-collection-tubes",
   "path": "/blood-collection-tubes/",
-  "title": "Blood Collection Tubes Wholesale | Edge Biogene",
-  "description": "Request bulk blood collection tubes and sample collection vials by additive, tube material, volume, cap type and pack size.",
+  "title": "Blood Collection Tubes Wholesale in Uttarakhand | Edge Biogene",
+  "description": "Buy blood collection tubes and sample vials wholesale in Uttarakhand by additive, material, volume and pack size. Request a bulk quote from Edge Biogene.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -130,15 +219,73 @@
       "item": "https://edgebiogene.com/blood-collection-tubes/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/blood-collection-tubes/#webpage",
+    "url": "https://edgebiogene.com/blood-collection-tubes/",
+    "name": "Blood Collection Tubes Wholesale in Uttarakhand | Edge Biogene",
+    "description": "Buy blood collection tubes and sample vials wholesale in Uttarakhand by additive, material, volume and pack size. Request a bulk quote from Edge Biogene.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy blood collection tubes wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of blood collection tubes for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of blood collection tubes?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.7"
+  "prio": "0.7",
+  "keywords": [
+   "blood collection tubes wholesale",
+   "EDTA tubes supplier Uttarakhand",
+   "vacuum blood collection tubes bulk"
+  ]
  },
  {
   "slug": "bulk-laboratory-supplies",
   "path": "/bulk-laboratory-supplies/",
-  "title": "Bulk Laboratory Supplies & Custom Orders | Edge Biogene",
-  "description": "Request bulk laboratory supplies, multi-item quotes and custom procurement support. Share product, quantity, specifications and delivery details.",
+  "title": "Bulk Laboratory Supplies Supplier in Uttarakhand | Edge Biogene",
+  "description": "Bulk laboratory supplies and custom procurement for hospitals and labs in Uttarakhand. Share your product list for one consolidated wholesale quotation.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -157,15 +304,89 @@
       "item": "https://edgebiogene.com/bulk-laboratory-supplies/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/bulk-laboratory-supplies/#webpage",
+    "url": "https://edgebiogene.com/bulk-laboratory-supplies/",
+    "name": "Bulk Laboratory Supplies Supplier in Uttarakhand | Edge Biogene",
+    "description": "Bulk laboratory supplies and custom procurement for hospitals and labs in Uttarakhand. Share your product list for one consolidated wholesale quotation.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Do you supply laboratory and hospital products in bulk?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. We support B2B wholesale enquiries for laboratory products, hospital supplies and consumables. Availability and pricing depend on the items and quantities."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a particular brand or manufacturer?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Share the manufacturer, brand, model number or specifications and our team will review suitable sourcing options."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What if the product I need is not listed?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Submit a custom sourcing enquiry with the product name, photographs, specifications or catalogue reference."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you offer customised products?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "We accept enquiries for specified sizes, materials, configurations and packaging. Feasibility depends on manufacturer capabilities and minimum order quantities."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I get wholesale pricing without buying online?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Use Request a Quote. Pricing is confirmed through a quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply throughout India?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage is confirmed based on your location, product type and order requirements."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.9"
+  "prio": "0.9",
+  "keywords": [
+   "bulk laboratory supplies",
+   "wholesale lab supplies Uttarakhand",
+   "laboratory procurement supplier"
+  ]
  },
  {
   "slug": "contact",
   "path": "/contact/",
-  "title": "Contact Edge Biogene Dehradun | Bulk Lab Quotes",
-  "description": "Contact Edge Biogene Diagnostic in Dehradun for laboratory products, wholesale quotations, multi-brand sourcing and office order booking.",
+  "title": "Contact Edge Biogene, Dehradun | Wholesale Lab Supply Quotes",
+  "description": "Contact Edge Biogene in Balawala, Dehradun for laboratory and hospital product quotations. Call or WhatsApp +91 70093 50898 for bulk and multi-brand sourcing.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -191,7 +412,14 @@
      "latitude": 30.2524789,
      "longitude": 78.1112429
     },
-    "hasMap": "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r"
+    "hasMap": "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r",
+    "areaServed": {
+     "@type": "State",
+     "name": "Uttarakhand"
+    },
+    "sameAs": [
+     "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r"
+    ]
    },
    {
     "@context": "https://schema.org",
@@ -210,15 +438,89 @@
       "item": "https://edgebiogene.com/contact/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/contact/#webpage",
+    "url": "https://edgebiogene.com/contact/",
+    "name": "Contact Edge Biogene, Dehradun | Wholesale Lab Supply Quotes",
+    "description": "Contact Edge Biogene in Balawala, Dehradun for laboratory and hospital product quotations. Call or WhatsApp +91 70093 50898 for bulk and multi-brand sourcing.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Do you supply laboratory and hospital products in bulk?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. We support B2B wholesale enquiries for laboratory products, hospital supplies and consumables. Availability and pricing depend on the items and quantities."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a particular brand or manufacturer?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Share the manufacturer, brand, model number or specifications and our team will review suitable sourcing options."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What if the product I need is not listed?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Submit a custom sourcing enquiry with the product name, photographs, specifications or catalogue reference."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you offer customised products?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "We accept enquiries for specified sizes, materials, configurations and packaging. Feasibility depends on manufacturer capabilities and minimum order quantities."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I get wholesale pricing without buying online?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Use Request a Quote. Pricing is confirmed through a quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply throughout India?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage is confirmed based on your location, product type and order requirements."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.8"
+  "prio": "0.8",
+  "keywords": [
+   "contact Edge Biogene",
+   "lab supplies Dehradun contact",
+   "wholesale quotation laboratory products"
+  ]
  },
  {
   "slug": "delivery-returns",
   "path": "/delivery-returns/",
-  "title": "Delivery & Returns Information | Edge Biogene",
-  "description": "Review how product-specific delivery timelines, handling requirements and returns are confirmed for Edge Biogene B2B orders.",
+  "title": "Delivery & Returns | Edge Biogene",
+  "description": "How delivery timelines, handling and returns are confirmed for Edge Biogene B2B laboratory and hospital supply orders in Uttarakhand and across India.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -237,15 +539,35 @@
       "item": "https://edgebiogene.com/delivery-returns/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/delivery-returns/#webpage",
+    "url": "https://edgebiogene.com/delivery-returns/",
+    "name": "Delivery & Returns | Edge Biogene",
+    "description": "How delivery timelines, handling and returns are confirmed for Edge Biogene B2B laboratory and hospital supply orders in Uttarakhand and across India.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
    }
   ],
-  "prio": "0.3"
+  "prio": "0.3",
+  "keywords": [
+   "Edge Biogene delivery",
+   "laboratory supplies delivery Uttarakhand",
+   "returns policy"
+  ]
  },
  {
   "slug": "diagnostic-reagents",
   "path": "/diagnostic-reagents/",
-  "title": "Diagnostic Reagents Supplier in India | Edge Biogene",
-  "description": "Source diagnostic reagents, controls, calibrators and laboratory chemicals subject to manufacturer specifications, storage and supply availability.",
+  "title": "Diagnostic Reagents Supplier in Uttarakhand | Edge Biogene",
+  "description": "Diagnostic reagents, controls, calibrators and laboratory chemicals supplier in Uttarakhand for pathology labs and hospitals. Request wholesale pricing today.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -270,15 +592,73 @@
       "item": "https://edgebiogene.com/diagnostic-reagents/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/diagnostic-reagents/#webpage",
+    "url": "https://edgebiogene.com/diagnostic-reagents/",
+    "name": "Diagnostic Reagents Supplier in Uttarakhand | Edge Biogene",
+    "description": "Diagnostic reagents, controls, calibrators and laboratory chemicals supplier in Uttarakhand for pathology labs and hospitals. Request wholesale pricing today.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy diagnostic reagents and laboratory chemicals wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of diagnostic reagents and laboratory chemicals for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of diagnostic reagents and laboratory chemicals?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.8"
+  "prio": "0.8",
+  "keywords": [
+   "diagnostic reagents supplier Uttarakhand",
+   "laboratory chemicals wholesale",
+   "biochemistry reagents supplier"
+  ]
  },
  {
   "slug": "diagnostic-test-kits",
   "path": "/diagnostic-test-kits/",
-  "title": "Diagnostic Test Kits Supplier | Edge Biogene",
-  "description": "Request suitable rapid diagnostic and laboratory test products by intended use, manufacturer, pack size and availability through Edge Biogene.",
+  "title": "Diagnostic Test Kits Supplier in Uttarakhand | Edge Biogene",
+  "description": "Rapid diagnostic test kits and laboratory test products wholesale in Uttarakhand by intended use, brand and pack size. Get a quote from Edge Biogene, Dehradun.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -303,15 +683,73 @@
       "item": "https://edgebiogene.com/diagnostic-test-kits/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/diagnostic-test-kits/#webpage",
+    "url": "https://edgebiogene.com/diagnostic-test-kits/",
+    "name": "Diagnostic Test Kits Supplier in Uttarakhand | Edge Biogene",
+    "description": "Rapid diagnostic test kits and laboratory test products wholesale in Uttarakhand by intended use, brand and pack size. Get a quote from Edge Biogene, Dehradun.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy diagnostic test kits wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of diagnostic test kits for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of diagnostic test kits?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.8"
+  "prio": "0.8",
+  "keywords": [
+   "diagnostic test kits supplier Uttarakhand",
+   "rapid test kits wholesale",
+   "cardiac marker kits supplier"
+  ]
  },
  {
   "slug": "hospital-consumables",
   "path": "/hospital-consumables/",
-  "title": "Hospital Consumables Wholesale India | Edge Biogene",
-  "description": "Request hospital consumables, disposable medical supplies and institution-focused sourcing support subject to brand, specification and availability.",
+  "title": "Hospital Consumables Wholesale in Uttarakhand | Edge Biogene",
+  "description": "Hospital consumables and disposable medical supplies wholesale in Uttarakhand — gloves, syringes, dressings, IV products and more. Request a bulk quotation.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -336,15 +774,73 @@
       "item": "https://edgebiogene.com/hospital-consumables/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/hospital-consumables/#webpage",
+    "url": "https://edgebiogene.com/hospital-consumables/",
+    "name": "Hospital Consumables Wholesale in Uttarakhand | Edge Biogene",
+    "description": "Hospital consumables and disposable medical supplies wholesale in Uttarakhand — gloves, syringes, dressings, IV products and more. Request a bulk quotation.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy hospital consumables wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of hospital consumables for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of hospital consumables?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.8"
+  "prio": "0.8",
+  "keywords": [
+   "hospital consumables wholesale Uttarakhand",
+   "disposable medical supplies supplier",
+   "surgical consumables wholesale"
+  ]
  },
  {
   "slug": "hospital-equipment",
   "path": "/hospital-equipment/",
-  "title": "Hospital Equipment & Devices Sourcing | Edge Biogene",
-  "description": "Enquire about available hospital equipment and healthcare devices by category, brand and model through Edge Biogene wholesale procurement support.",
+  "title": "Hospital Equipment Supplier in Uttarakhand | Edge Biogene",
+  "description": "Hospital equipment and medical devices sourcing in Uttarakhand by category, brand and model. Dehradun-based wholesale procurement for hospitals and clinics.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -369,15 +865,73 @@
       "item": "https://edgebiogene.com/hospital-equipment/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/hospital-equipment/#webpage",
+    "url": "https://edgebiogene.com/hospital-equipment/",
+    "name": "Hospital Equipment Supplier in Uttarakhand | Edge Biogene",
+    "description": "Hospital equipment and medical devices sourcing in Uttarakhand by category, brand and model. Dehradun-based wholesale procurement for hospitals and clinics.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy hospital equipment wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of hospital equipment for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of hospital equipment?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.8"
+  "prio": "0.8",
+  "keywords": [
+   "hospital equipment supplier Uttarakhand",
+   "medical devices wholesale Dehradun",
+   "hospital furniture supplier Uttarakhand"
+  ]
  },
  {
   "slug": "industries-we-serve",
   "path": "/industries-we-serve/",
-  "title": "Laboratory Supplies for Hospitals & Labs | Edge Biogene",
-  "description": "Edge Biogene supports diagnostic laboratories, hospitals, clinics, distributors and institutional buyers with suitable laboratory product sourcing.",
+  "title": "Lab Supplies for Hospitals & Labs in Uttarakhand | Edge Biogene",
+  "description": "Edge Biogene supplies diagnostic laboratories, hospitals, clinics, distributors and institutions across Uttarakhand with laboratory and hospital products.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -396,15 +950,73 @@
       "item": "https://edgebiogene.com/industries-we-serve/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/industries-we-serve/#webpage",
+    "url": "https://edgebiogene.com/industries-we-serve/",
+    "name": "Lab Supplies for Hospitals & Labs in Uttarakhand | Edge Biogene",
+    "description": "Edge Biogene supplies diagnostic laboratories, hospitals, clinics, distributors and institutions across Uttarakhand with laboratory and hospital products.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy laboratory and hospital supplies wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of laboratory and hospital supplies for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of laboratory and hospital supplies?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.7"
+  "prio": "0.7",
+  "keywords": [
+   "laboratory supplies for hospitals Uttarakhand",
+   "diagnostic lab supplier",
+   "institutional medical supplies"
+  ]
  },
  {
   "slug": "laboratory-analyzers",
   "path": "/laboratory-analyzers/",
-  "title": "Laboratory Analyzers & Machines Supplier | Edge Biogene",
-  "description": "Request hematology, biochemistry and other lab analyzer models based on requirements, supplier availability and institution-specific specifications.",
+  "title": "Laboratory Analyzers Supplier in Uttarakhand | Edge Biogene",
+  "description": "Hematology, biochemistry, electrolyte and immunoassay laboratory analyzers supplier in Uttarakhand. Share your model requirement for a wholesale quotation.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -429,15 +1041,73 @@
       "item": "https://edgebiogene.com/laboratory-analyzers/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/laboratory-analyzers/#webpage",
+    "url": "https://edgebiogene.com/laboratory-analyzers/",
+    "name": "Laboratory Analyzers Supplier in Uttarakhand | Edge Biogene",
+    "description": "Hematology, biochemistry, electrolyte and immunoassay laboratory analyzers supplier in Uttarakhand. Share your model requirement for a wholesale quotation.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy laboratory analyzers wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of laboratory analyzers for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of laboratory analyzers?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.8"
+  "prio": "0.8",
+  "keywords": [
+   "laboratory analyzers supplier Uttarakhand",
+   "hematology analyzer supplier",
+   "biochemistry analyzer wholesale"
+  ]
  },
  {
   "slug": "laboratory-consumables",
   "path": "/laboratory-consumables/",
-  "title": "Laboratory Consumables Wholesale India | Edge Biogene",
-  "description": "Enquire about blood collection supplies, specimen containers, pipette tips, plasticware and lab glassware with bulk and multi-brand sourcing options.",
+  "title": "Laboratory Consumables Wholesale in Uttarakhand | Edge Biogene",
+  "description": "Laboratory consumables wholesale in Uttarakhand — blood collection supplies, specimen containers, pipette tips, plasticware and glassware at bulk pricing.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -462,15 +1132,73 @@
       "item": "https://edgebiogene.com/laboratory-consumables/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/laboratory-consumables/#webpage",
+    "url": "https://edgebiogene.com/laboratory-consumables/",
+    "name": "Laboratory Consumables Wholesale in Uttarakhand | Edge Biogene",
+    "description": "Laboratory consumables wholesale in Uttarakhand — blood collection supplies, specimen containers, pipette tips, plasticware and glassware at bulk pricing.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy laboratory consumables wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of laboratory consumables for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of laboratory consumables?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.8"
+  "prio": "0.8",
+  "keywords": [
+   "laboratory consumables wholesale Uttarakhand",
+   "lab plasticware supplier",
+   "pipette tips wholesale"
+  ]
  },
  {
   "slug": "laboratory-equipment",
   "path": "/laboratory-equipment/",
-  "title": "Laboratory Equipment Supplier in India | Edge Biogene",
-  "description": "Source microscopes, centrifuges, incubators and other laboratory equipment by brand or specifications. Request a wholesale quotation from Edge Biogene.",
+  "title": "Laboratory Equipment Supplier in Uttarakhand | Edge Biogene",
+  "description": "Laboratory equipment supplier in Uttarakhand for microscopes, centrifuges, incubators and more. Dehradun-based wholesale sourcing by brand and specification.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -495,15 +1223,73 @@
       "item": "https://edgebiogene.com/laboratory-equipment/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/laboratory-equipment/#webpage",
+    "url": "https://edgebiogene.com/laboratory-equipment/",
+    "name": "Laboratory Equipment Supplier in Uttarakhand | Edge Biogene",
+    "description": "Laboratory equipment supplier in Uttarakhand for microscopes, centrifuges, incubators and more. Dehradun-based wholesale sourcing by brand and specification.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy laboratory equipment wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of laboratory equipment for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of laboratory equipment?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.8"
+  "prio": "0.8",
+  "keywords": [
+   "laboratory equipment supplier Uttarakhand",
+   "microscope supplier Dehradun",
+   "centrifuge wholesale supplier"
+  ]
  },
  {
   "slug": "laboratory-supplies-dehradun",
   "path": "/laboratory-supplies-dehradun/",
-  "title": "Lab Consumables & Equipment Supplier Dehradun | Edge Biogene",
-  "description": "Visit Edge Biogene in Dehradun for laboratory supply enquiries, bulk quotations and order booking. Explore lab equipment, reagents and consumables.",
+  "title": "Laboratory Supplies Supplier in Dehradun | Edge Biogene",
+  "description": "Visit Edge Biogene in Balawala, Dehradun for laboratory equipment, reagents and consumables. Wholesale quotations, bulk orders and multi-brand sourcing.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -529,7 +1315,14 @@
      "latitude": 30.2524789,
      "longitude": 78.1112429
     },
-    "hasMap": "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r"
+    "hasMap": "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r",
+    "areaServed": {
+     "@type": "State",
+     "name": "Uttarakhand"
+    },
+    "sameAs": [
+     "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r"
+    ]
    },
    {
     "@context": "https://schema.org",
@@ -548,15 +1341,73 @@
       "item": "https://edgebiogene.com/laboratory-supplies-dehradun/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/laboratory-supplies-dehradun/#webpage",
+    "url": "https://edgebiogene.com/laboratory-supplies-dehradun/",
+    "name": "Laboratory Supplies Supplier in Dehradun | Edge Biogene",
+    "description": "Visit Edge Biogene in Balawala, Dehradun for laboratory equipment, reagents and consumables. Wholesale quotations, bulk orders and multi-brand sourcing.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy laboratory supplies in Dehradun wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of laboratory supplies in Dehradun for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of laboratory supplies in Dehradun?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.8"
+  "prio": "0.8",
+  "keywords": [
+   "laboratory supplies Dehradun",
+   "lab equipment shop Dehradun",
+   "medical supplies Balawala Dehradun"
+  ]
  },
  {
   "slug": "multi-brand-laboratory-sourcing",
   "path": "/multi-brand-laboratory-sourcing/",
-  "title": "Multi-Brand Laboratory Product Sourcing | Edge Biogene",
-  "description": "Source laboratory products by brand, model, material and specifications. Edge Biogene helps business buyers request custom multi-brand sourcing quotations.",
+  "title": "Multi-Brand Laboratory Sourcing in Uttarakhand | Edge Biogene",
+  "description": "Source laboratory products by brand, model, material and specification in Uttarakhand. Edge Biogene consolidates multi-brand requirements into one quotation.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -575,15 +1426,65 @@
       "item": "https://edgebiogene.com/multi-brand-laboratory-sourcing/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/multi-brand-laboratory-sourcing/#webpage",
+    "url": "https://edgebiogene.com/multi-brand-laboratory-sourcing/",
+    "name": "Multi-Brand Laboratory Sourcing in Uttarakhand | Edge Biogene",
+    "description": "Source laboratory products by brand, model, material and specification in Uttarakhand. Edge Biogene consolidates multi-brand requirements into one quotation.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Do you supply laboratory and hospital products in bulk?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. We support B2B wholesale enquiries for laboratory products, hospital supplies and consumables. Availability and pricing depend on the items and quantities."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a particular brand or manufacturer?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Share the manufacturer, brand, model number or specifications and our team will review suitable sourcing options."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What if the product I need is not listed?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Submit a custom sourcing enquiry with the product name, photographs, specifications or catalogue reference."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.9"
+  "prio": "0.9",
+  "keywords": [
+   "multi-brand laboratory sourcing",
+   "custom lab product sourcing Uttarakhand",
+   "laboratory procurement services"
+  ]
  },
  {
   "slug": "privacy-policy",
   "path": "/privacy-policy/",
-  "title": "Privacy Policy | Edge Biogene Diagnostic",
-  "description": "Read how Edge Biogene handles quotation enquiries, business contact details and website analytics data.",
+  "title": "Privacy Policy | Edge Biogene",
+  "description": "How Edge Biogene handles quotation enquiries, business contact details and website analytics data for its laboratory and hospital supplies website.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -602,15 +1503,33 @@
       "item": "https://edgebiogene.com/privacy-policy/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/privacy-policy/#webpage",
+    "url": "https://edgebiogene.com/privacy-policy/",
+    "name": "Privacy Policy | Edge Biogene",
+    "description": "How Edge Biogene handles quotation enquiries, business contact details and website analytics data for its laboratory and hospital supplies website.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
    }
   ],
-  "prio": "0.3"
+  "prio": "0.3",
+  "keywords": [
+   "Edge Biogene privacy policy"
+  ]
  },
  {
   "slug": "products",
   "path": "/products/",
-  "title": "Laboratory & Medical Supply Products | Edge Biogene",
-  "description": "Explore laboratory equipment, reagents, diagnostic products, lab consumables and hospital supplies. Request specifications and bulk quotations.",
+  "title": "Laboratory & Hospital Supply Products in Uttarakhand | Edge Biogene",
+  "description": "Explore laboratory equipment, analyzers, reagents, test kits, consumables and hospital supplies available through Edge Biogene, Dehradun. Request a quote.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -629,15 +1548,73 @@
       "item": "https://edgebiogene.com/products/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/products/#webpage",
+    "url": "https://edgebiogene.com/products/",
+    "name": "Laboratory & Hospital Supply Products in Uttarakhand | Edge Biogene",
+    "description": "Explore laboratory equipment, analyzers, reagents, test kits, consumables and hospital supplies available through Edge Biogene, Dehradun. Request a quote.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where can I buy laboratory and hospital supply products wholesale in Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Edge Biogene is a Dehradun-based B2B supplier of laboratory and hospital supply products for hospitals, diagnostic laboratories, clinics and distributors across Uttarakhand. Share your requirement to receive a wholesale quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get the price of laboratory and hospital supply products?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Share the product name, preferred brand or model, quantity, specifications and delivery PIN. Price, availability and lead time are confirmed in the quotation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I request a specific brand or model?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Edge Biogene offers multi-brand sourcing, so you can share the manufacturer, brand, model number or specifications and suitable options will be reviewed, subject to availability."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you supply outside Uttarakhand?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Delivery coverage outside Uttarakhand is confirmed based on your location, product type and order requirements. Share your delivery PIN with the enquiry."
+      }
+     }
+    ]
    }
   ],
-  "prio": "0.9"
+  "prio": "0.9",
+  "keywords": [
+   "laboratory products Uttarakhand",
+   "hospital supply products",
+   "diagnostic products wholesale"
+  ]
  },
  {
   "slug": "terms-and-conditions",
   "path": "/terms-and-conditions/",
   "title": "Terms & Conditions | Edge Biogene",
-  "description": "Read the terms for laboratory supply enquiries, quotations, availability, fulfilment and use of the Edge Biogene website.",
+  "description": "Terms for laboratory supply enquiries, quotations, product availability, order fulfilment and use of the Edge Biogene website, Dehradun, Uttarakhand.",
   "ld": [
    {
     "@context": "https://schema.org",
@@ -656,8 +1633,26 @@
       "item": "https://edgebiogene.com/terms-and-conditions/"
      }
     ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://edgebiogene.com/terms-and-conditions/#webpage",
+    "url": "https://edgebiogene.com/terms-and-conditions/",
+    "name": "Terms & Conditions | Edge Biogene",
+    "description": "Terms for laboratory supply enquiries, quotations, product availability, order fulfilment and use of the Edge Biogene website, Dehradun, Uttarakhand.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://edgebiogene.com/#website"
+    },
+    "about": {
+     "@id": "https://edgebiogene.com/#business"
+    }
    }
   ],
-  "prio": "0.3"
+  "prio": "0.3",
+  "keywords": [
+   "Edge Biogene terms and conditions"
+  ]
  }
 ]
