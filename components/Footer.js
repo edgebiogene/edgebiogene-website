@@ -22,7 +22,7 @@ export default function Footer() {
           <div>
             <h4>Get in Touch</h4>
             <ul className="fc">
-              <li>👤 Himanshu Sharma</li>
+              <li>👤 Edgebiogene</li>
               <li>📞 <a href={'tel:' + TEL}>{PHONE}</a></li>
               <li>✉️ <a href={'mailto:' + EMAIL}>{EMAIL}</a></li>
               <li>📍 {ADDR}</li>

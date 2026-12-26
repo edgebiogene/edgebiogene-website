@@ -62,8 +62,8 @@ export default function QuoteProvider({ children }) {
     const n = who.n.trim(), p = who.p.trim();
     if (!n || !p) { flash('Please enter name and phone'); return; }
     const text = '*Quotation Request - Edge Biogene*\nName: ' + n + '\nPhone: ' + p + '\nDelivery city / PIN: ' + (who.a.trim() || '-') + '\n\n*Items:*\n' + keys.map((k, i) => (i + 1) + '. ' + k + '  x ' + cart[k].q).join('\n') + '\n\nTotal items: ' + total + '\nPlease share wholesale price, availability and lead time.';
-    const wa = 'https://api.whatsapp.com/send?phone=917009350898&text=' + encodeURIComponent(text);
-    const mail = 'mailto:sales.edgebiogene@gmail.com?subject=' + encodeURIComponent('Quotation request from ' + n) + '&body=' + encodeURIComponent(text);
+    const wa = 'https://api.whatsapp.com/send?phone=919027344811&text=' + encodeURIComponent(text);
+    const mail = 'mailto:edgebiogene@gmail.com?subject=' + encodeURIComponent('Quotation request from ' + n) + '&body=' + encodeURIComponent(text);
     setSent({ wa, mail });
     track('generate_lead', { source: 'quote_list' });
     window.open(wa, '_blank');

@@ -46,7 +46,7 @@ export default function RfqForm() {
     if (rows.some((r) => !r.n.trim() || !(Number(r.q) > 0))) return bad('Each product line needs a product name and a quantity.');
     if (!consent) return bad('Please tick the consent box so we can contact you about this quotation.');
     const t = '*Request for Quotation - Edge Biogene*\nEnquiry type: ' + type + '\nBusiness: ' + f.fb.trim() + '\nContact person: ' + f.fn.trim() + '\nPhone: +91' + ph + '\nEmail: ' + (f.em.trim() || '-') + '\nDelivery PIN: ' + f.pin.trim() + '\n\n*Products:*\n' + rows.map((r, i) => (i + 1) + '. ' + r.n.trim() + (r.b.trim() ? ' (' + r.b.trim() + ')' : '') + ' - ' + r.q + ' ' + r.u).join('\n') + (f.note.trim() ? '\n\nNotes: ' + f.note.trim() : '');
-    const wa = 'https://api.whatsapp.com/send?phone=917009350898&text=' + encodeURIComponent(t);
+    const wa = 'https://api.whatsapp.com/send?phone=919027344811&text=' + encodeURIComponent(t);
     const mail = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Quotation request from ' + f.fb.trim()) + '&body=' + encodeURIComponent(t);
     const dup = t === last.current.t && Date.now() - last.current.at < 60000;
     last.current = { t, at: Date.now() };
@@ -111,7 +111,7 @@ export default function RfqForm() {
           </div>
         </form>
         <aside className="cside rv in">
-          <div className="pcard"><div className="av"><span>HS</span></div><div><small>Contact Person</small><h3 style={{ fontSize: '1.15rem' }}>Himanshu Sharma</h3><p>Edge Biogene</p></div></div>
+          <div className="pcard"><div className="av"><span>EB</span></div><div><small>Contact Person</small><h3 style={{ fontSize: '1.15rem' }}>Edgebiogene</h3><p>Edge Biogene</p></div></div>
           <ul className="why2"><li>Multi-item quotation in one request</li><li>Brand and model requests reviewed</li><li>Price, stock and lead time confirmed in the quote</li></ul>
           <Link className="btn o" href="/products/">Browse Products</Link>
         </aside>
