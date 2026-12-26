@@ -249,3 +249,5 @@ nav ul a.on{color:var(--c2);font-weight:700}
 .sugg-none{padding:12px 18px;color:var(--mu);font-size:.92rem}
 .nores{max-width:760px;margin:10px auto 40px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;color:var(--mu)}
 .nores a{color:var(--c2);font-weight:700}
+
+.pc.rv{opacity:1;transform:none}
