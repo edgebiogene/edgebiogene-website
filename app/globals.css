@@ -182,10 +182,12 @@ footer.ft{text-align:left;padding:0;background:linear-gradient(180deg,#eaf1ff,#d
 .cside{display:grid;gap:16px}.pcard{display:flex;gap:16px;align-items:center;padding:20px;border-radius:22px;background:var(--card,#fff);border:1px solid var(--line)}
 .av{width:68px;height:68px;border-radius:50%;padding:3px;background:conic-gradient(var(--c1),var(--c3),var(--c2),var(--c1));animation:spn 6s linear infinite;flex:none}.av span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#fff;font-weight:800;color:var(--c2);animation:spn 6s linear infinite reverse}@keyframes spn{to{transform:rotate(360deg)}}
 .pcard small{color:var(--mu);font-size:.78rem}.pcard h4{font-size:1.15rem}.pcard p{color:var(--mu);font-size:.85rem}
-.mapc{position:relative;height:190px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,#dbeafe,#e0f7fa);background-image:linear-gradient(rgba(37,99,235,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(37,99,235,.09) 1px,transparent 1px);background-size:30px 30px}
+.mapc{position:relative;height:320px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,#dbeafe,#e0f7fa);background-image:linear-gradient(rgba(37,99,235,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(37,99,235,.09) 1px,transparent 1px);background-size:30px 30px}
 .mapc i{position:absolute;left:50%;top:44%;width:30px;height:30px;margin:-15px;border-radius:50%;border:2px solid var(--c2);animation:rng 2.4s ease-out infinite}.mapc i.r2{animation-delay:1.2s}
 .pin{position:absolute;left:50%;top:44%;transform:translate(-50%,-90%);font-size:2.2rem;animation:bnc 1.6s ease-in-out infinite}@keyframes bnc{50%{transform:translate(-50%,-110%)}}
+.mapc iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .adr{position:absolute;left:10px;right:10px;bottom:10px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.92);font-size:.8rem;color:var(--tx);text-align:center}
+a.adr{text-decoration:none;font-weight:600}
 .why2{list-style:none;display:grid;gap:8px;font-size:.9rem;color:var(--mu)}.why2 li:before{content:"✓ ";color:var(--c1);font-weight:800}
 .steps2{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1150px;margin:22px auto 0;position:relative}
 .st2{text-align:center;padding:26px 22px;border-radius:22px;background:var(--card,#fff);border:1px solid var(--line);transition:.35s}.st2:hover{transform:translateY(-6px);border-color:var(--c2)}
