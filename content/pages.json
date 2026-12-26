@@ -24,6 +24,12 @@
      "postalCode": "248001",
      "addressCountry": "IN"
     },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 30.2524789,
+     "longitude": 78.1112429
+    },
+    "hasMap": "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r",
     "areaServed": {
      "@type": "State",
      "name": "Uttarakhand"
@@ -66,7 +72,13 @@
      "addressRegion": "Uttarakhand",
      "postalCode": "248001",
      "addressCountry": "IN"
-    }
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 30.2524789,
+     "longitude": 78.1112429
+    },
+    "hasMap": "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r"
    },
    {
     "@context": "https://schema.org",
@@ -173,7 +185,13 @@
      "addressRegion": "Uttarakhand",
      "postalCode": "248001",
      "addressCountry": "IN"
-    }
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 30.2524789,
+     "longitude": 78.1112429
+    },
+    "hasMap": "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r"
    },
    {
     "@context": "https://schema.org",
@@ -505,7 +523,13 @@
      "addressRegion": "Uttarakhand",
      "postalCode": "248001",
      "addressCountry": "IN"
-    }
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 30.2524789,
+     "longitude": 78.1112429
+    },
+    "hasMap": "https://www.google.com/maps/place/Edge+Biogene/@30.2527878,78.1111094,20.01z/data=!4m6!3m5!1s0x39092588df32ee81:0xd1124a84e26b8057!8m2!3d30.2524789!4d78.1112429!16s%2Fg%2F11z2ybxq5r"
    },
    {
     "@context": "https://schema.org",
